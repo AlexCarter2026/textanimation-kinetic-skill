@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "textanimation-kinetic-skill",
+  "scenario": "Vertical Shorts Title Pack (10 Transparent 9:16 Overlays)",
+  "tool": "https://textanimation.org/match-cut-text",
+  "methodology": "https://textanimation.org/methodology",
+  "input": {
+    "resolution": "1080x1920",
+    "safeZoneCompliance": "tiktok-reels-shorts",
+    "export": "webm-yuva420p"
+  },
+  "expectedQaOutcome": {
+    "zeroUiOverlap": true,
+    "consistentBaselineY": true
+  }
+}

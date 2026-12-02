@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "textanimation-kinetic-skill",
+  "scenario": "15-Second SaaS Launch Hook (120 BPM Match-Cut Text)",
+  "tool": "https://textanimation.org/match-cut-text",
+  "methodology": "https://textanimation.org/methodology",
+  "input": {
+    "bpm": 120,
+    "fps": 60,
+    "aspectRatio": "16:9",
+    "beatsPerPhrase": 2,
+    "words": [
+      "UPLOAD",
+      "CLEAN",
+      "EXPORT",
+      "IN SECONDS"
+    ]
+  },
+  "expectedQaOutcome": {
+    "framesPerCut": 30,
+    "contrastRatio": ">= 10:1",
+    "alphaOverlay": true
+  }
+}

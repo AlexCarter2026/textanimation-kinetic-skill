@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "textanimation-kinetic-skill",
+  "scenario": "Fixing High-Contrast White Text Over Bright Snow/Sky Footage",
+  "tool": "https://textanimation.org/match-cut-text",
+  "methodology": "https://textanimation.org/methodology",
+  "input": {
+    "backgroundLuminance": "high",
+    "remedy": "add-dark-glass-pill-rgba(15,23,42,0.72)-and-1px-border"
+  },
+  "expectedQaOutcome": {
+    "wcagContrast": ">= 7:1",
+    "instantLegibility": true
+  }
+}
